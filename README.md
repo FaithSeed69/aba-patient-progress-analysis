@@ -54,3 +54,12 @@ This project demonstrates how healthcare-related data can be queried, organized,
 The findings could help inform operational monitoring and identify patterns that may warrant further review by clinical teams.
 
 Because the dataset is small and synthetic, the results should not be interpreted as clinical evidence or proof that an intervention caused a behavior change.
+## Interactive Tableau Dashboards
+
+### Dashboard 1: ABA Patient Progress Tracking Dashboard
+
+[View Dashboard 1 on Tableau Public](https://public.tableau.com/views/ABAProjectDataDashboard/Dashboard1?:language=en-US&:origin=viz_share_link)
+
+### Dashboard 2: ABA Behavior Progress Overview
+
+[View Dashboard 2 on Tableau Public](https://public.tableau.com/views/ABAProjectDataDashboard/Dashboard2?:language=en-US&:origin=viz_share_link)
