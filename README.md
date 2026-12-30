@@ -59,8 +59,8 @@ Because the dataset is small and synthetic, the results should not be interprete
 ### Dashboard 1: ABA Patient Progress Tracking Dashboard
 
 [View Dashboard 1 on Tableau Public](https://public.tableau.com/views/ABAProjectDataDashboard/Dashboard1?:language=en-US&:origin=viz_share_link)
-![ABA Patient Progress Tracking Dashboard](IMG_0290.webp)
+https://github.com/FaithSeed69/aba-patient-progress-analysis/blob/main/IMG_0290.jpeg
 ### Dashboard 2: ABA Behavior Progress Overview
 
 [View Dashboard 2 on Tableau Public](https://public.tableau.com/views/ABAProjectDataDashboard/Dashboard2?:language=en-US&:origin=viz_share_link)
-![ABA Behavior Progress Overview](IMG_0289.webp)
+https://github.com/FaithSeed69/aba-patient-progress-analysis/blob/main/IMG_0289.jpeg
